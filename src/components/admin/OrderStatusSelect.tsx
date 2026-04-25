@@ -37,7 +37,7 @@ export function OrderStatusSelect({ orderId, currentStatus }: { orderId: string,
   }
 
   return (
-    <Select value={status} onValueChange={handleValueChange} disabled={isUpdating}>
+    <Select value={status} onValueChange={(val) => val && handleValueChange(val)} disabled={isUpdating}>
       <SelectTrigger className={`w-[140px] h-8 text-xs font-medium border ${STATUS_COLORS[status] || 'bg-surface-container'}`}>
         <SelectValue placeholder="Status" />
       </SelectTrigger>

@@ -101,7 +101,7 @@ export default function ProductsPage() {
               {/* Category Filter */}
               <div className="flex items-center gap-2">
                 <span className="text-[10px] uppercase font-bold tracking-widest text-muted-foreground hidden sm:block">Profile</span>
-                <Select value={category} onValueChange={setCategory}>
+                <Select value={category} onValueChange={(val) => val && setCategory(val)}>
                   <SelectTrigger className="w-[140px] h-11 rounded-full border-border/50 bg-surface-container-low">
                     <SelectValue placeholder="Scent Profile" />
                   </SelectTrigger>
@@ -116,7 +116,7 @@ export default function ProductsPage() {
               {/* Sort By */}
               <div className="flex items-center gap-2">
                 <span className="text-[10px] uppercase font-bold tracking-widest text-muted-foreground hidden sm:block">Sort</span>
-                <Select value={sortBy} onValueChange={setSortBy}>
+                <Select value={sortBy} onValueChange={(val) => val && setSortBy(val)}>
                   <SelectTrigger className="w-[160px] h-11 rounded-full border-border/50 bg-surface-container-low">
                     <SelectValue placeholder="Sort By" />
                   </SelectTrigger>
